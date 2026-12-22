@@ -1,0 +1,60 @@
+# Gian Andrea Stragiotti
+
+> Official website of Gian Andrea Stragiotti (born 12 September 2007), a Swiss Formula Kite racer from Zurich. Formula Kite European Champion 2026, Vice World Champion 2026 and 4x Youth World Champion. His goal is an Olympic medal at the Los Angeles 2028 Games. The site is bilingual (English/German).
+
+Gian is a member of the Swiss Sailing Team and races for the Zürcher Yacht Club. He attends the United School of Sports (a Swiss Olympic partner school). He started kiteboarding at 9, competed in Freestyle and Big Air, and moved to Formula Kite racing, the Olympic kite class. In 2026 he received the Youth Sports Award (Nachwuchspreis) of the City of Zurich and was one of four male finalists for World Sailing's Young World Sailor of the Year.
+
+The website is a single page. Sections are reached with anchors (e.g. `/#competition`).
+
+## Main sections
+
+- [Home](https://flying-gianandrea.com/): Titles, photo gallery, latest news and Instagram
+- [About](https://flying-gianandrea.com/#about): Personal story, facts (Zurich, born 2007, 186 cm), teams and clubs
+- [Competition](https://flying-gianandrea.com/#competition): Upcoming events and full results from 2019 to 2026
+- [News](https://flying-gianandrea.com/#news): News posts and media coverage (press, TV)
+- [Partners](https://flying-gianandrea.com/#partners): Sponsors, associations and clubs
+- [Contact](https://flying-gianandrea.com/#contact): Contact details and autograph card
+
+## Key results
+
+- 2026: 1st, Formula Kite European Championships, Akyaka (TUR)
+- 2026: 2nd, Formula Kite World Championships, Viana do Castelo (POR)
+- 2026: 2nd, Formula Kite Youth World Championships U21, Urla (TUR)
+- 2025: 1st, Youth Sailing World Championships U19, Vilamoura (POR), winning every race
+- 2025: 2nd, Formula Kite European Championships, Urla (TUR)
+- 2024: 1st, Formula Kite Youth World Championships U21, Gizzeria (ITA)
+- 2023: 1st, KiteFoil Youth World Championship U17, Gizzeria (ITA)
+- 2022: 1st, KiteFoil Youth World Championship U17, Torregrande (ITA)
+- 2026: Youth Sports Award of the City of Zurich
+- 2023: Swiss Junior Sailor of the Year
+
+## Upcoming
+
+- Until 30 December 2026: public voting for the Swiss Sports Awards 2026, category Best Talent (nominee) – https://www.sports-awards.ch/de/nominierte/best-talent/
+- 3 January 2027: Sports Awards show (SRF 1, RTS 2, RSI LA 2)
+- 15–22 January 2027: Formula Kite World Championships, Fortaleza (BRA), Olympic qualifying event
+
+## Partners
+
+- Gold partners: [Flysurfer](https://flysurfer.com/), [Schweizer Sporthilfe](https://sporthilfe.ch/), [Halle 41](https://halle41.ch), [Zürcher Yacht Club](https://www.zyc.ch/)
+- Partners: [O'Neill](https://oneill.com/), [SK Shapes](https://www.skshapes.com), [Pro Kitesports](https://prokitesports.ch), [Hintermann Gartengestaltung](http://www.ihr-gartengestalter.ch/home)
+- Associations: [Swiss Sailing](https://www.swiss-sailing.ch), [Swiss Sailing Team](http://www.swiss-sailing-team.ch/), [Swiss Kitesailing Association](https://www.swisskitesailing.ch)
+
+## Media
+
+- [City of Zurich: Sportpreis der Stadt Zürich 2026 (Youth Sports Award)](https://www.stadt-zuerich.ch/de/aktuell/medienmitteilungen/2026/12/sportpreis-der-stadt-zuerich-fuer-das-gc-team-schwaller-gian-andrea-stragiotti-und-angelika-weber.html)
+- [World Sailing: Invincible Stragiotti hails perfect end to Youth Worlds chapter](https://www.sailing.org/2025/12/20/invincible-stragiotti-hails-perfect-end-to-youth-worlds-chapter)
+- [blue News / Keystone-SDA: Stragiotti wins European Championship title in Formula Kite](https://www.bluewin.ch/en/sport/stragiotti-wins-european-championship-title-in-formula-kite-li.3597453)
+- [SRF Sportpanorama: Mit dem Kite Richtung LA28](https://www.srf.ch/play/tv/sportpanorama/video/sportpanorama-mit-studiogast-raphael-diaz?urn=urn%3Asrf%3Avideo%3A841e44d7-1e9a-441a-9d84-6bf1b3806086)
+- [Wikipedia (German)](https://de.wikipedia.org/wiki/Gian_Stragiotti)
+
+## Contact
+
+- Email: gian@stragiotti.ch (Stragiotti Sports, Nürensdorf, Switzerland)
+- [Instagram @gianstragiotti](https://www.instagram.com/gianstragiotti/)
+- [Facebook](https://www.facebook.com/flyinggianandrea/)
+- [YouTube](http://www.youtube.com/@gianandreastragiotti3386)
+
+## Optional
+
+- [Legal notice & privacy](https://flying-gianandrea.com/#legal)

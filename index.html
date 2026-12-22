@@ -2,26 +2,58 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<base href="/">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gian Andrea Stragiotti – Swiss Kiteboarder</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<meta name="description" content="Official website of Gian Andrea Stragiotti – Swiss Formula Kite racer, European Champion 2026, Vice World Champion 2026 and 4x Youth World Champion. Road to LA 2028.">
+<meta name="author" content="Gian Andrea Stragiotti">
+<meta name="theme-color" content="#06222b">
+<link rel="canonical" href="https://flying-gianandrea.com/">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="favicon-512.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gian Andrea Stragiotti">
+<meta property="og:title" content="Gian Andrea Stragiotti – Swiss Kiteboarder">
+<meta property="og:description" content="Official website of Gian Andrea Stragiotti – Swiss Formula Kite racer, European Champion 2026, Vice World Champion 2026 and 4x Youth World Champion. Road to LA 2028.">
+<meta property="og:url" content="https://flying-gianandrea.com/">
+<meta property="og:image" content="https://flying-gianandrea.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://flying-gianandrea.com/og-image.jpg">
+<link rel="preload" href="fonts/jost-latin-200-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/hero_main.jpg" as="image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Gian Andrea Stragiotti","url":"https://flying-gianandrea.com/","image":"https://flying-gianandrea.com/og-image.jpg","jobTitle":"Formula Kite athlete","nationality":"Switzerland","sameAs":["https://www.instagram.com/gianstragiotti/","https://www.facebook.com/flyinggianandrea/","http://www.youtube.com/@gianandreastragiotti3386","https://de.wikipedia.org/wiki/Gian_Stragiotti"]}</script>
 <script>
-/* =====================================================================
-   INHALT DER WEBSEITE – hier wird alles angepasst.
-   Texte mit { en: "...", de: "..." } sind zweisprachig.
-   Bilder liegen im Ordner img/ (neue Bilder einfach Claude schicken).
-   ===================================================================== */
 const SITE = {
 
-  /* ---------- NEWS / BLOG ----------
-     Neueste zuerst. Felder: date (Anzeige), title, text (Absätze mit \n), image, link, linkText */
   news: [
+    { date: "21.12.2026",
+      title: { en: "Vote for me: Sports Awards 2026 – Best Talent", de: "Vote für mich: Sports Awards 2026 – Best Talent" },
+      text: {
+        en: "I’m nominated for the Swiss Sports Awards 2026 in the category «Best Talent» – together with Anja Grossmann (mountain bike) and Chiara von Moos (ski freestyle).\nThe public decides: you can vote for me online until 30 December 2026. Every vote counts – thank you so much for your support!\nThe winners will be announced at the Sports Awards show on Sunday, 3 January 2027, live on SRF 1, RTS 2 and RSI LA 2.",
+        de: "Ich bin für die Sports Awards 2026 in der Kategorie «Best Talent» nominiert – zusammen mit Anja Grossmann (Mountainbike) und Chiara von Moos (Ski Freestyle).\nDas Publikum entscheidet: Du kannst bis am 30. Dezember 2026 online für mich voten. Jede Stimme zählt – vielen Dank für deine Unterstützung!\nDie Gewinner werden an der Sports-Awards-Show am Sonntag, 3. Januar 2027, live auf SRF 1, RTS 2 und RSI LA 2 bekanntgegeben."
+      },
+      image: "img/news_sportsawards.jpg",
+      link: "https://www.sports-awards.ch/de/nominierte/best-talent/",
+      linkText: { en: "Vote now", de: "Jetzt voten" } },
+    { date: "02.12.2026",
+      title: { en: "Youth Sports Award of the City of Zurich 2026", de: "Nachwuchspreis der Stadt Zürich 2026" },
+      text: {
+        en: "I’m very happy and proud to receive the Youth Sports Award 2026 («Nachwuchspreis») from the City of Zurich – for winning the elite Formula Kite European Championships this year.\nThis year’s other winners are the GC Zurich curling team Schwaller (World Champions) and Angelika Weber for her commitment to promoting sport. A big thank you to the City of Zurich, the Zürcher Yacht Club, Swiss Sailing and everyone who supports me on my road to LA 2028!",
+        de: "Ich freue mich riesig und bin sehr stolz: Die Stadt Zürich zeichnet mich mit dem Nachwuchspreis 2026 aus – für den Gewinn der Elite-Europameisterschaft in der olympischen Formula Kite.\nWeitere Preisträger sind das Curling-Team Schwaller des GC Zürich (Weltmeisterinnen) und Angelika Weber für ihr Engagement in der Sportförderung. Herzlichen Dank an die Stadt Zürich, den Zürcher Yacht Club, Swiss Sailing und alle, die mich auf dem Weg nach LA 2028 unterstützen!"
+      },
+      image: "img/news_sportpreis.jpg",
+      link: "https://www.stadt-zuerich.ch/de/aktuell/medienmitteilungen/2026/12/sportpreis-der-stadt-zuerich-fuer-das-gc-team-schwaller-gian-andrea-stragiotti-und-angelika-weber.html",
+      linkText: { en: "Press release City of Zurich", de: "Medienmitteilung Stadt Zürich" } },
     { date: "04.11.2026",
       title: { en: "Finalist for Young World Sailor of the Year 2026", de: "Finalist bei der Wahl zum Young World Sailor of the Year 2026" },
       text: {
-        en: "I’m honoured to be one of the four male finalists for World Sailing’s Young World Sailor of the Year 2026 – the highest award a sailor under the age of 21 can receive.\nSharing the shortlist with Manuel Bragança (BRA), Paul Loiseau (FRA) and Federico Pilloni (ITA) is a huge motivation on my road to LA 2028.\nThe winner will be announced on 18 November 2026 at the World Sailing Awards in Qingdao, China. Thank you all for your amazing support!",
-        de: "Ich bin sehr stolz, einer der vier Finalisten bei der Wahl zum Young World Sailor of the Year 2026 von World Sailing zu sein – der höchsten Auszeichnung, die ein Segler unter 21 Jahren erhalten kann.\nZusammen mit Manuel Bragança (BRA), Paul Loiseau (FRA) und Federico Pilloni (ITA) auf der Shortlist zu stehen, ist eine riesige Motivation auf meinem Weg nach LA 2028.\nDer Gewinner wird am 18. November 2026 an den World Sailing Awards in Qingdao, China, bekanntgegeben. Danke euch allen für die grossartige Unterstützung!"
+        en: "I’m honoured to be one of the four male finalists for World Sailing’s Young World Sailor of the Year 2026 – the highest award a sailor under the age of 21 can receive.\nSharing the shortlist with Manuel Bragança (BRA), Paul Loiseau (FRA) and Federico Pilloni (ITA) is a huge motivation on my road to LA 2028.\nAt the World Sailing Awards in Qingdao, China, on 18 November 2026, the award went to Manuel Bragança from Brazil – congratulations! Being among the four finalists is a big honour for me. Thank you all for your amazing support!",
+        de: "Ich bin sehr stolz, einer der vier Finalisten bei der Wahl zum Young World Sailor of the Year 2026 von World Sailing zu sein – der höchsten Auszeichnung, die ein Segler unter 21 Jahren erhalten kann.\nZusammen mit Manuel Bragança (BRA), Paul Loiseau (FRA) und Federico Pilloni (ITA) auf der Shortlist zu stehen, ist eine riesige Motivation auf meinem Weg nach LA 2028.\nAn den World Sailing Awards am 18. November 2026 in Qingdao, China, ging die Auszeichnung an Manuel Bragança aus Brasilien – herzliche Gratulation! Unter den vier Finalisten zu sein, ist für mich eine grosse Ehre. Danke euch allen für die grossartige Unterstützung!"
       },
       image: "img/news_finalist.jpg",
       link: "https://www.sailing.org/awards/young-world-sailor-of-the-year/",
@@ -37,9 +69,10 @@ const SITE = {
       linkText: { en: "Watch on Play SRF", de: "Auf Play SRF ansehen" } }
   ],
 
-  /* ---------- IN DEN MEDIEN (Presse-Links auf der News-Seite) ----------
-     Neueste zuerst. Felder: date, source, title, url, text {en,de} (1 Satz) */
   press: [
+    { date: "02.12.2026", source: "Stadt Zürich", url: "https://www.stadt-zuerich.ch/de/aktuell/medienmitteilungen/2026/12/sportpreis-der-stadt-zuerich-fuer-das-gc-team-schwaller-gian-andrea-stragiotti-und-angelika-weber.html",
+      title: "Sportpreis der Stadt Zürich für das GC-Team Schwaller, Gian Andrea Stragiotti und Angelika Weber",
+      text: { en: "The City of Zurich awards me its Youth Sports Award 2026.", de: "Die Stadt Zürich verleiht mir den Nachwuchspreis 2026." } },
     { date: "27.09.2026", source: "SRF Sportpanorama", url: "https://www.srf.ch/play/tv/sportpanorama/video/sportpanorama-mit-studiogast-raphael-diaz?urn=urn%3Asrf%3Avideo%3A841e44d7-1e9a-441a-9d84-6bf1b3806086",
       title: "Gian Stragiotti: Mit dem Kite Richtung LA28",
       text: { en: "TV feature on one of Switzerland’s biggest kite talents and his Olympic dream.", de: "TV-Porträt über eines der grössten Schweizer Kite-Talente und seinen Olympia-Traum." } },
@@ -84,23 +117,20 @@ const SITE = {
       text: { en: "My Wikipedia article (German).", de: "Mein Wikipedia-Artikel." } }
   ],
 
-  /* ---------- HEADER-BILDER DER UNTERSEITEN (Kontakt: contact.image) ---------- */
-  pageHeaders: { news: "img/p21.jpg", about: "img/p12.jpg", gear: "img/hdr_gear.jpg", competition: "img/hdr_competition.jpg", partners: "img/hdr_partners.jpg" },
+  pageHeaders: { news: "img/p21.jpg", about: "img/p12.jpg", competition: "img/tile_competition.jpg", partners: "img/hdr_partners.jpg" },
 
-  /* ---------- KACHELN unter dem Titelbild ---------- */
   tiles: { about: "img/p30.jpg", competition: "img/p07.jpg", contact: "img/p24.jpg" },
 
-  /* ---------- HOME ---------- */
   heroImage: "img/hero_main.jpg",
   titles: [
     { title: { en: "European Champion", de: "Europameister" },
-      lines: ["🥇 2026 Formula Kite"] },
+      lines: [["g","2026 Formula Kite"]] },
     { title: { en: "Vice World Champion", de: "Vize Weltmeister" },
-      lines: ["🥈 2026 Formula Kite"] },
+      lines: [["s","2026 Formula Kite"]] },
     { title: { en: "4x Youth World Champion", de: "4x Jugendweltmeister" },
-      lines: ["🥇 2025 Formula Kite (U19)", "🥇 2024 Formula Kite (U21)", "🥇 2023 KiteFoil (U17)", "🥇 2022 KiteFoil (U17)"] }
+      lines: [["g","2025 Formula Kite (U19)"], ["g","2024 Formula Kite (U21)"], ["g","2023 KiteFoil (U17)"], ["g","2022 KiteFoil (U17)"]] }
   ],
-  homeSlider: ["img/p36.jpg", "img/p16.jpg", "img/p35.jpg", "img/p33.jpg", "img/p34.jpg", "img/p14.jpg"],
+  homeSlider: ["img/home1.jpg", "img/home2.jpg", "img/home3.jpg", "img/home4.jpg", "img/home5.jpg", "img/home6.jpg", "img/home7.jpg", "img/home8.jpg"],
   instagram: [
     { img: "img/ig1.jpg", url: "https://www.instagram.com/kiteclasses/p/De_U06DjrrJ/" },
     { img: "img/ig2.jpg", url: "https://www.instagram.com/swisssailingteam/p/De9t6X7tyCX/" },
@@ -115,19 +145,17 @@ const SITE = {
     { img: "img/ig11.jpg", url: "https://www.instagram.com/kiteclasses/p/DcT0FFlDux1/" }
   ],
 
-  /* ---------- ABOUT ---------- */
   about: {
-    image: "img/prof.jpg",
+    image: "img/prof_about.jpg",
     text: {
-      en: "Hi,\nI’m Gian Andrea Stragiotti.\nI fell in love with kiteboarding at the age of 9, and by 10, I discovered my passion for KiteFoil. The wind, the water, and this lifestyle have given me so much. Sharing this passion with people around the world is an incredible feeling. It’s all about those soul moments – gliding across the water or soaring through the air while feeling deeply connected to nature’s beauty.\nAfter competing internationally in Freestyle, I transitioned to Big Air and eventually to Formula Kite Racing, where I won the Youth World Champion title three years in a row. My ambition to win an Olympic medal at the Los Angeles 2028 Games demands relentless hard work, both physically and mentally. On this journey to LA 2028, I’m fortunate to have the support of many amazing partners, for which I’m extremely grateful.\nI’ll continue sharing the highs and lows, the glory, and the priveledged experiences of this journey on social media. Stay connected!",
-      de: "Hey,\nIch bin Gian Andrea Stragiotti.\nIm Alter von 9 Jahren have ich mich in das Kitesurfen verliebt und mit 10 Jahren meine Leidenschaft für KiteFoil entdeckt. Der Wind, das Wasser und dieser Lebensstil bedeuten mir sehr viel. Diese Leidenschaft mit Menschen auf der ganzen Welt zu teilen, ist ein unglaubliches Gefühl. Es geht um die mystischen Momente - über das Wasser zu gleiten oder durch die Luft zu schweben und sich dabei tief mit der Schönheit der Natur verbunden zu fühlen.\nNachdem ich an internationalen Freestyle-Wettbewerben teilgenommen hatte, wechselte ich zum BigAir und schliesslich zum Formula Kite Racing, wo ich drei Jahre in Folge den Jugendweltmeistertitel gewann. Mein Ehrgeiz, bei den Spielen in Los Angeles 2028 eine olympische Medaille zu gewinnen, erfordert unermüdliche harte Arbeit, sowohl körperlich als auch mental. Auf meinem Weg nach LA 2028 habe ich das Glück, von vielen tollen Partnern unterstützt zu werden, wofür ich sehr dankbar bin.\nIch werde weiterhin die Höhen und Tiefen, die Erfolge und die privilegierten Erfahrungen dieser Reise in den sozialen Medien teilen. Stay connected!"
+      en: "Hi,\nI’m Gian Andrea Stragiotti.\nI fell in love with kiteboarding at the age of 9, and by 10, I discovered my passion for KiteFoil. The wind, the water, and this lifestyle have given me so much. Sharing this passion with people around the world is an incredible feeling. It’s all about those soul moments – gliding across the water or soaring through the air while feeling deeply connected to nature’s beauty.\nAfter competing internationally in Freestyle, I transitioned to Big Air and eventually to Formula Kite Racing. So far I have won four Youth World Champion titles, and in 2026 I became European Champion and Vice World Champion. My ambition to win an Olympic medal at the Los Angeles 2028 Games demands relentless hard work, both physically and mentally. On this journey to LA 2028, I’m fortunate to have the support of many amazing partners, for which I’m extremely grateful.\nI’ll continue sharing the highs and lows, the glory, and the privileged experiences of this journey on social media. Stay connected!",
+      de: "Hey,\nIch bin Gian Andrea Stragiotti.\nIm Alter von 9 Jahren habe ich mich in das Kitesurfen verliebt und mit 10 Jahren meine Leidenschaft für KiteFoil entdeckt. Der Wind, das Wasser und dieser Lebensstil bedeuten mir sehr viel. Diese Leidenschaft mit Menschen auf der ganzen Welt zu teilen, ist ein unglaubliches Gefühl. Es geht um die mystischen Momente - über das Wasser zu gleiten oder durch die Luft zu schweben und sich dabei tief mit der Schönheit der Natur verbunden zu fühlen.\nNachdem ich an internationalen Freestyle-Wettbewerben teilgenommen hatte, wechselte ich zum BigAir und schliesslich zum Formula Kite Racing. Bisher habe ich vier Jugendweltmeistertitel gewonnen, und 2026 wurde ich Europameister und Vize-Weltmeister. Mein Ehrgeiz, bei den Spielen in Los Angeles 2028 eine olympische Medaille zu gewinnen, erfordert unermüdliche harte Arbeit, sowohl körperlich als auch mental. Auf meinem Weg nach LA 2028 habe ich das Glück, von vielen tollen Partnern unterstützt zu werden, wofür ich sehr dankbar bin.\nIch werde weiterhin die Höhen und Tiefen, die Erfolge und die privilegierten Erfahrungen dieser Reise in den sozialen Medien teilen. Stay connected!"
     },
-    /* icon: home, birthday, school, team, height, weight, like, dislike */
     facts: [
       { icon: "home",     text: { en: "Zurich, Switzerland", de: "Zürich, Schweiz" } },
       { icon: "birthday", text: "12.09.2007" },
       { icon: "school",   text: { en: "United School of Sports (Swiss olympic Partner school)", de: "United School of Sports (Schweizer Olympische Partnerschule)" } },
-      { icon: "team",     text: "Swiss Sailing\nSwiss Sailing Team\nSwiss Kitesailing Association (SKA)\nZürich Yacht Club" },
+      { icon: "team",     text: "Swiss Sailing\nSwiss Sailing Team\nSwiss Kitesailing Association (SKA)\nZürcher Yacht Club" },
       { icon: "height",   text: "186 cm" },
       { icon: "weight",   text: "95 kg" },
       { icon: "like",     text: { en: "experiment in the kitchen, cat lover :– )", de: "In der Küche experimentieren, Katzen-Liebhaber :– )" } },
@@ -136,74 +164,61 @@ const SITE = {
     slider: ["img/p02.jpg","img/p03.jpg","img/p06.jpg","img/p18.jpg","img/p09.jpg"]
   },
 
-  /* ---------- GEAR ---------- */
-  gear: [
-    { cat: "Formula Kite", items: [
-      { name: "Flysurfer VMG", img: "img/gear_vmg.jpg" },
-      { name: "SK Shapes Beyond Bar", img: "img/gear_skshapes.jpg" },
-      { name: "Tarifa Foil Boards", img: "img/gear_tarifa.jpg" } ] },
-    { cat: "Freeride / Big Air", items: [
-      { name: "Flysurfer ERA²", img: "img/gear_era.jpg" },
-      { name: "Flysurfer SONIC⁵", img: "img/gear_sonic7.jpg" },
-      { name: "Force Control Bar", img: "img/gear_forcebar.jpg" } ] }
-  ],
 
-  /* ---------- COMPETITION ---------- */
   calendarTitle: { en: "Calendar 2026 - 2027", de: "Kalender 2026 - 2027" },
   calendar: [
     ["JAN 15-22, 2027", "Formula Kite World Championships, Fortaleza (BRA) (Olympic Qualifying Event)"]
   ],
-  /* Pro Jahr Gruppen mit Titel (oder "" ohne Titel) und Resultat-Zeilen */
   results: [
     { year: "2026", groups: [
-      { title: "🌍 WORLDS 🌍", lines: [
+      { title: "WORLDS", lines: [
         "2nd place, Formula Kite World Championships, Viana do Castelo (POR)",
         "2nd place, Formula Kite Youth World Championships U21, Urla (TUR)"] },
-      { title: "🇪🇺 EUROPEANS 🇪🇺", lines: ["1st place, Formula Kite European Championships, Akyaka (TUR)"] },
-      { title: "📍 Sailing Grand Slam 📍", lines: [
+      { title: "EUROPEANS", lines: ["1st place, Formula Kite European Championships, Akyaka (TUR)"] },
+      { title: "Sailing Grand Slam", lines: [
         "4th place, Semaine Olympique Française, Hyères (FRA)",
         "5th place, Trofeo Princesa Sofia Palma, Bastilla (ESP)",
         "9th place, Long Beach OCR, (USA)"] } ] },
     { year: "2025", groups: [
-      { title: "🌍 WORLDS 🌍", lines: [
+      { title: "WORLDS", lines: [
         "1st place, Youth Sailing World Championship U19, Vilamoura (POR)",
         "2nd place, Formula Kite Youth World Championships U21, Azores (POR)",
         "5th place, Formula Kite World Championships, Cagliari (ITA)"] },
-      { title: "🇪🇺 EUROPEANS 🇪🇺", lines: [
-        "2nd, Formula Kite European Championships, Urla (TUR)",
+      { title: "EUROPEANS", lines: [
+        "2nd place, Formula Kite European Championships, Urla (TUR)",
         "3rd place, Formula Kite Youth European Championships U21, Gizzeria (ITA)"] },
-      { title: "📍 FORMULA KITE STOPS 📍", lines: [
+      { title: "FORMULA KITE STOPS", lines: [
         "3rd place, Semaine Olympique Française, Hyères (FRA)",
         "11th place, Trofeo Princesa Sofia Palma, Bastilla (ESP)"] } ] },
     { year: "2024", groups: [
-      { title: "🌍 WORLDS 🌍", lines: [
+      { title: "WORLDS", lines: [
         "1st place, Formula Kite Youth World Championships U21, Gizzeria (ITA)",
         "2nd place, Youth Sailing World Championship U19, Lake Garda (ITA)",
         "14th place, Formula Kite World Championships, Hyères (FRA)"] },
-      { title: "🇪🇺 EUROPEANS 🇪🇺", lines: [
+      { title: "EUROPEANS", lines: [
         "2nd place, Formula Kite European Championships U21, Torregrande (ITA)",
-        "22th place, Formula Kite European Championship, Mar Menor (ESP)"] },
-      { title: "📍 FORMULA KITE STOPS 📍", lines: [
+        "22nd place, Formula Kite European Championship, Mar Menor (ESP)"] },
+      { title: "FORMULA KITE STOPS", lines: [
         "3rd place, KiteFoil World Series, Cagliari (ITA)",
         "5th place, KiteFoil World Series Austria, Traunsee (AUT)",
         "13th place, Last Chance Regatta, Hyères (FRA)"] },
-      { title: "🇨🇭 SWISS 🇨🇭", lines: ["1st place, Swiss Formula Kite Championship, Portalban (CH)"] } ] },
+      { title: "SWISS", lines: ["1st place, Swiss Formula Kite Championship, Portalban (CH)"] } ] },
     { year: "2023", groups: [
-      { title: "🌍 WORLDS 🌍", lines: [
+      { title: "WORLDS", lines: [
         "1st place, KiteFoil Youth A's Class World Championship U17, Gizzeria (ITA)",
         "5th place, World Sailing Youth Championship U19, Buzios (BRA)",
         "7th place, Formula Kite World Championship U21, Gizzeria (ITA)",
         "52nd place, Formula Kite World Championship, The Hague (NED)"] },
-      { title: "🇪🇺 EUROPEANS 🇪🇺", lines: [
+      { title: "EUROPEANS", lines: [
         "3rd place, Formula Kite European Championships U21, Torregrande (ITA)",
         "29th place, Formula Kite European Championship, Portsmouth (UK)"] },
-      { title: "📍 FORMULA KITE STOPS 📍", lines: [
+      { title: "FORMULA KITE STOPS", lines: [
         "1st place, Engie Kite Tour U19, Fréjus (FRA)",
         "2nd place, Engie Kite Tour overall, Fréjus (FRA)",
         "11th place, KiteFoil World Series, Cagliari (ITA)",
         "41st place, Semaine Olympique Française, Hyères (FRA)",
         "49th place, Trofeo Princesa Sofia Palma, Bastilla (ESP)"] },
-      { title: "🇨🇭 SWISS 🇨🇭", lines: [
+      { title: "SWISS", lines: [
         "1st place, Formula Kite Swiss Series 2023",
         "1st place, Swiss KiteFoil Series Act 2, Murtensee (CH)",
         "1st place, Swiss Freestyle Series KiteFoil, Urnersee (CH)",
@@ -211,11 +226,11 @@ const SITE = {
         "2nd place, Swiss Freestyle Series Strapless, Urnersee (CH)",
         "1st place, Swiss Freestyle Series all disciplines U18, Urnersee (CH)"] } ] },
     { year: "2022", groups: [
-      { title: "🌍 WORLDS 🌍", lines: ["1st place, KiteFoil Youth A's Class World Championship, Torregrande (ITA)"] },
-      { title: "🇪🇺 EUROPEANS 🇪🇺", lines: [
+      { title: "WORLDS", lines: ["1st place, KiteFoil Youth A's Class World Championship, Torregrande (ITA)"] },
+      { title: "EUROPEANS", lines: [
         "1st place, KiteFoil Youth A's Class European Championship, Gizzeria (ITA)",
         "48th place, European Formula Kite Championship, Nafpaktos (GRE)"] },
-      { title: "📍 FORMULA KITE STOPS 📍", lines: [
+      { title: "FORMULA KITE STOPS", lines: [
         "1st place, Copa Brasil Formula Kite U19, Ilhabela (BRA)",
         "2nd place, KiteFoil A's Grand Prix, Campione del Garda (ITA)",
         "3rd place, RYA Formula Kite, Portsmouth (UK)",
@@ -224,7 +239,7 @@ const SITE = {
         "5th place, German Formula Kite Championship, Travemünde (GER)",
         "8th place, Pan American Formula Kite Championship, São Luís (BRA)",
         "61st place, Semaine Olympique Française, Hyères (FRA)"] },
-      { title: "🇨🇭 SWISS 🇨🇭", lines: [
+      { title: "SWISS", lines: [
         "1st place, KiteFoil Swiss Series 2022 Act 1 U18, Hyères (FRA)",
         "1st place, Swiss Freestyle Series Foil U18, Urnersee (CH)",
         "1st place, Swiss Freestyle Series Twintip U18, Urnersee (CH)",
@@ -247,7 +262,7 @@ const SITE = {
         "14th place, Campionato Italiano KiteFoil, Gallipoli (ITA)"] } ] },
     { year: "2020", groups: [
       { title: "", lines: [
-        "4th place, KiteFoil European Championship U15, Cran Canaria (ES)",
+        "4th place, KiteFoil European Championship U15, Gran Canaria (ES)",
         "1st place, Swiss KiteFoil Series U18"] } ] },
     { year: "2019", groups: [
       { title: "", lines: [
@@ -256,7 +271,6 @@ const SITE = {
   ],
   competitionSlider: ["img/p26.jpg", "img/p11.jpg", "img/p20.jpg", "img/p25.jpg"],
 
-  /* ---------- PARTNERS ---------- */
   partnersIntro: {
     en: "Ambitious training alone is not enough to achieve big goals – a loyal and supportive environment is just as important. I am very grateful for the encouragement I receive from my family, school, manufacturers, clubs and all other partners. Thank you.",
     de: "Ehrgeiziges Training allein reicht nicht aus, um grosse Ziele zu erreichen - ein loyales und unterstützendes Umfeld ist genauso wichtig. Ich bin sehr dankbar für die Unterstützung, die ich von meiner Familie, der Schule, den Herstellern, den Klubs und allen anderen Partnern erhalte. Vielen Dank."
@@ -269,6 +283,9 @@ const SITE = {
       { name: "Schweizer Sporthilfe", url: "https://sporthilfe.ch/", logo: "img/logo_sporthilfe.png",
         en: "For over 50 years, Schweizer Sporthilfe has been committed to providing financial support for performance-oriented young and elite athletes. Competitive athletes and their families face financial challenges, particularly at a young age and in fringe sports or disabled sports, where there is a lack of media coverage, major sponsors and high prize money.",
         de: "Seit über 50 Jahren setzt sich die Schweizer Sporthilfe für die finanzielle Unterstützung von leistungsorientierten Nachwuchs- sowie Eliteathletinnen und-athleten ein. Besonders im Nachwuchsalter und in Randsportarten oder im Behindertensport, wo mediale Präsenz, grosse Sponsoren und hohe Preisgelder fehlen, sind Leistungssportlerinnen und -sportler sowie ihre Familien finanziellen Herausforderungen ausgesetzt." },
+      { name: "Halle 41", url: "https://halle41.ch", logo: "img/logo_halle41.png",
+        en: "Goal-oriented and always up-to-date scientifically based therapy approaches as well as a professional and sympathetic team with BSc. and MSc. Degrees distinguish us. We put the patient and the healing process in the foreground and help with the communication between doctor, insurance company and patient. In this way we ensure an uncomplicated, rapid and efficient recovery.",
+        de: "Zielorientierte und stets aktuelle wissenschaftlich basierte Therapieansätze sowie ein professionelles und sympathisches Team mit BSc. und MSc. Abschlüssen zeichnen uns aus. Die Patienten und den Heilungsverlauf stellen wir in den Vordergrund und helfen mit der Kommunikation zwischen Arzt, Versicherung und Patient. So stellen wir eine unkomplizierte, rasche und effiziente Genesung sicher." },
       { name: "Zürcher Yacht Club", url: "https://www.zyc.ch/", logo: "img/logo_zyc.png",
         en: "The youth department of the Zurich Yacht Clubs (ZYC) offers children and young people a platform to learn all aspects of sailing. This ranges from beginner training to accompanied participation in international regattas. An important part are also the activities that do not take place on the water, such as boat maintenance, theory (rules, weather, …), strength/condition training and social events.",
         de: "Die Jugendabteilung der Zürcher Yacht Clubs (ZYC) bietet Kindern und Jugendlichen eine Plattform um alle Aspekte des Segelns zu lernen. Das geht vom Anfängertraining bis hin zur begleiteten Teilnahme an internationalen Regatten. Wichtiger Bestandteil sind ausserdem die Aktivitäten, welche nicht auf dem Wasser stattfinden, wie beispielsweise Bootsunterhalt, Theorie (Regeln, Wetter, ...), Kraft-/Konditionstraining und gesellschaftliche Anlässe." }
@@ -280,9 +297,6 @@ const SITE = {
       { name: "SK Shapes", url: "https://www.skshapes.com", logo: "img/logo_skshapes.png",
         en: "We are a bunch of international riders who are addicted to kite sports. We are at the forefront of pushing the sport which helps us in developing incredibly innovative quality products engineered to specific needs. Our aim is to develop the ideal equipment for kite sport whether racing or freeriding. By testing our products during countless hours in varied conditions we make sure that our products are ideal for all kind of kite sessions.",
         de: "Wir sind eine Gruppe von internationalen Fahrern, die dem Kitesport verfallen sind. Wir sind an vorderster Front dabei, den Sport voranzutreiben, was uns dabei hilft, unglaublich innovative Qualitätsprodukte zu entwickeln, die auf spezifische Bedürfnisse zugeschnitten sind. Unser Ziel ist es, die ideale Ausrüstung für den Kitesport zu entwickeln, egal ob im Rennsport oder beim Freeriden. Durch das Testen unserer Produkte in unzähligen Stunden unter verschiedensten Bedingungen stellen wir sicher, dass unsere Produkte ideal für alle Arten von Kite-Sessions sind." },
-      { name: "Halle 41", url: "https://halle41.ch", logo: "img/logo_halle41.png",
-        en: "Goal-oriented and always up-to-date scientifically based therapy approaches as well as a professional and sympathetic team with BSc. and MSc. Degrees distinguish us. We put the patient and the healing process in the foreground and help with the communication between doctor, insurance company and patient. In this way we ensure an uncomplicated, rapid and efficient recovery.",
-        de: "Zielorientierte und stets aktuelle wissenschaftlich basierte Therapieansätze sowie ein professionelles und sympathisches Team mit BSc. und MSc. Abschlüssen zeichnen uns aus. Die Patienten und den Heilungsverlauf stellen wir in den Vordergrund und helfen mit der Kommunikation zwischen Arzt, Versicherung und Patient. So stellen wir eine unkomplizierte, rasche und effiziente Genesung sicher." },
       { name: "Pro Kitesports", url: "https://prokitesports.ch", logo: "img/logo_prokitesports.png",
         en: "We offer you everything about kitesurfing, snowkiting, foiling, wingfoiling, windfoiling, SUPing and original accessories from the best brands at the best price, 365 days a year! The team of Pro Kitesports, DRIVEN BY OUR PASSION is very happy to share our passion with you and to offer you the best possible support.",
         de: "Wir bieten Dir alles Rund ums Kitesurfen, Snowkiten, Foilen, Foilsurfen, Wingfoilen, Windfoilen, SUPen und original Zubehör von den besten Marken zum besten Preis, 365 Tagen im Jahr! Das Team von Pro Kitesports, DRIVEN BY OUR PASSION teilt sehr gerne unsere Leidenschaft mit Dir und um Dir die bestmögliche Unterstützung bieten zu können." },
@@ -299,30 +313,34 @@ const SITE = {
         de: "Unsere Vision ist, dass sich Schweizer Nachwuchs- und Spitzensegler nachhaltig in der Weltspitze etabliert haben und regelmässig Medaillen an Welt- und Europameisterschaften sowie an Olympischen Spielen gewinnen." },
       { name: "Swiss Kitesailing Association (SKA)", url: "https://www.swisskitesailing.ch", logo: "img/logo_ska.png",
         en: "The Swiss Kitesailing Association Class (SKA) is representing the different kite classes in Switzerland. The association is responsible for the regattas, promoting the kite sports and supporting the youth.",
-        de: "Die Swiss Kitesailing Association Class (SKA) ist die Klassenvereinigung für den Kitesport in der Schweizer. Der Verein ist für die Ausübung von Regatta verantwortlich, fördert den Kitesport und unterstützt die Jugend." },
+        de: "Die Swiss Kitesailing Association Class (SKA) ist die Klassenvereinigung für den Kitesport in der Schweiz. Der Verein ist für die Ausübung von Regatta verantwortlich, fördert den Kitesport und unterstützt die Jugend." },
       { name: "Zürcher Yacht Club", url: "https://www.zyc.ch/", logo: "img/logo_zyc.png",
         en: "The youth department of the Zurich Yacht Clubs (ZYC) offers children and young people a platform to learn all aspects of sailing. This ranges from beginner training to accompanied participation in international regattas. An important part are also the activities that do not take place on the water, such as boat maintenance, theory (rules, weather, …), strength/condition training and social events.",
         de: "Die Jugendabteilung der Zürcher Yacht Clubs (ZYC) bietet Kindern und Jugendlichen eine Plattform um alle Aspekte des Segelns zu lernen. Das geht vom Anfängertraining bis hin zur begleiteten Teilnahme an internationalen Regatten. Wichtiger Bestandteil sind ausserdem die Aktivitäten, welche nicht auf dem Wasser stattfinden, wie beispielsweise Bootsunterhalt, Theorie (Regeln, Wetter, ...), Kraft-/Konditionstraining und gesellschaftliche Anlässe." }
     ]}
   ],
-  /* Logo-Leiste unten auf jeder Seite */
-  logoStrip: ["flysurfer","oneill","skshapes","zyc","halle41","prokitesports","hintermann","swisssailing","sst","ska"],
+  logoStrip: ["flysurfer","sporthilfe","oneill","skshapes","zyc","halle41","prokitesports","hintermann","swisssailing","sst","ska"],
 
-  /* ---------- CONTACT ---------- */
   contact: {
-    address: "Stragiotti Sports\nGian Stragiotti\nSunnerainstrasse 25\nCH-8309 Nürensdorf",
-    email: "gian@stragiotti.ch",
-    image: "img/p28.jpg"
+    address: "Stragiotti Sports\nGian Stragiotti\nSunnerainstrasse 25\nCH-8309 Nürensdorf\nSchweiz",
+    email: "gian@stragiotti.ch"
   },
   social: [
     { name: "Instagram", icon: "ig", url: "https://www.instagram.com/gianstragiotti/" },
     { name: "Facebook",  icon: "fb", url: "https://www.facebook.com/flyinggianandrea/" },
     { name: "YouTube",   icon: "yt", url: "http://www.youtube.com/@gianandreastragiotti3386" }
   ],
-  credit: "Web by Samira Stragiotti"
+  credit: ""
 };
-/* ===================== ENDE INHALT ===================== */
 </script><style>
+@font-face{font-family:"Jost";font-style:normal;font-weight:200;font-display:swap;src:url(fonts/jost-latin-200-normal.woff2) format("woff2")}
+@font-face{font-family:"Jost";font-style:normal;font-weight:300;font-display:swap;src:url(fonts/jost-latin-300-normal.woff2) format("woff2")}
+@font-face{font-family:"Jost";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/jost-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Jost";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/jost-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:300;font-display:swap;src:url(fonts/inter-latin-300-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format("woff2")}
 :root{--teal-rgb:0,61,76;--deep-rgb:6,34,43;--teal:#003d4c;--deep:#06222b;--ink:#0d1b20;--mut:#5f6f75;--line:#e6eaec;--soft:#f4f6f7;--or:#e8963a;--gold:#d4a73a;--silver:#aab4ba;--bronze:#b9774a}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -330,19 +348,18 @@ body{font-family:Inter,system-ui,sans-serif;font-size:15px;color:var(--ink);back
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
 .disp{font-family:Jost,Inter,sans-serif;font-weight:300;letter-spacing:-.005em;line-height:1.05}
-.uline{position:relative;padding-bottom:18px}.uline::after{content:"";position:absolute;left:0;bottom:0;width:46px;height:2px;background:var(--or)}
 .kick{font-size:12px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--or)}
-.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+:root{--side:clamp(24px,6vw,110px)}
+.wrap{max-width:calc(1180px + 2*var(--side));margin:0 auto;padding:0 var(--side)}
 
-/* header */
 header{position:fixed;top:0;left:0;right:0;z-index:60;height:84px;transition:background .3s,box-shadow .3s,height .3s}
-header .in{max-width:1280px;margin:0 auto;height:100%;display:flex;align-items:center;justify-content:space-between;padding:0 28px}
+header .in{max-width:calc(1280px + 2*var(--side));margin:0 auto;height:100%;display:flex;align-items:center;justify-content:space-between;padding:0 var(--side)}
 header .logo{background:none;padding:0;opacity:.82;transition:opacity .3s}
 header .logo:hover{opacity:1}
 header .logo img{height:54px;width:auto}
-header.solid{background:rgba(var(--deep-rgb),.55);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);box-shadow:0 1px 0 rgba(255,255,255,.08);height:72px}
+header.solid{background:rgba(var(--deep-rgb),.55);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);box-shadow:0 1px 0 rgba(255,255,255,.08);height:58px}
 header.solid .logo{padding:0}
-header.solid .logo img{height:48px}
+header.solid .logo img{height:38px}
 nav{display:flex;align-items:center;gap:6px}
 nav a{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#fff;padding:8px 12px;position:relative;transition:color .2s}
 header.solid nav a{color:#fff}
@@ -351,71 +368,51 @@ nav a:hover::after,nav a.on::after{transform:scaleX(1)}
 nav #lang{border:1px solid currentColor;border-radius:30px;padding:5px 12px;margin-left:8px;opacity:.85}
 .burger{display:none;background:none;border:0;font-size:26px;color:#fff;cursor:pointer}
 header.solid .burger{color:#fff}
-@media(max-width:899px){.hero{height:88vh!important;min-height:560px!important}.hero .bg{background-position:44% 40%!important}.hero h1{font-size:35px!important;margin-bottom:12px!important}.hero .lines{font-size:10px!important;letter-spacing:.16em!important}.hero .wrap{padding-bottom:64px!important}}
+@media(max-width:899px){.hero{height:88vh!important;min-height:560px!important}.hero .bg{background-position:44% 40%!important}.hero h1{font-size:35px!important;margin-bottom:12px!important}.hero .lines{font-size:10px!important;letter-spacing:.16em!important}.hero .wrap{padding-bottom:16px!important}}
 @media(max-width:920px){nav{display:none;position:absolute;top:100%;left:0;right:0;background:rgba(var(--deep-rgb),.94);backdrop-filter:blur(14px);flex-direction:column;align-items:stretch;padding:12px 20px 20px;box-shadow:0 12px 30px rgba(0,0,0,.25)}nav a{color:#fff!important}nav.open{display:flex}.burger{display:block}}
 
 .page{display:none}.page.on{display:block;animation:fade .5s ease}
 @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 
-/* page hero (subpages) */
 .phero{position:relative;height:52vh;min-height:360px;max-height:580px;background-size:cover;background-position:center;display:flex;align-items:flex-end}
 .phero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(var(--deep-rgb),.55) 0%,rgba(var(--deep-rgb),.25) 40%,rgba(var(--deep-rgb),.85) 100%)}
 .phero .wrap{position:relative;z-index:2;width:100%;padding-bottom:44px}
 .phero h1{color:#fff;font-size:clamp(40px,5.4vw,72px);font-weight:200;position:relative;padding-bottom:18px}.phero h1::after{content:"";position:absolute;left:0;bottom:0;width:46px;height:2px;background:var(--or)}
-.phero{filter:none}.phero[data-hdr="partners"]::before,.phero[data-hdr="gear"]::before,.phero[data-hdr="competition"]::before{display:none}.phero[data-hdr="partners"]{background-position:center 100%}.phero[data-hdr="gear"]{background-position:center 30%}.phero[data-hdr="competition"]{background-position:center 8%}#cbg{background-position:center 15%}.phero[data-hdr="partners"]::after,.phero[data-hdr="gear"]::after,.phero[data-hdr="competition"]::after{background:linear-gradient(180deg,rgba(var(--deep-rgb),.45) 0%,rgba(var(--deep-rgb),0) 35%,rgba(var(--deep-rgb),.1) 65%,rgba(var(--deep-rgb),.75) 100%)}.phero::before{content:"";position:absolute;inset:0;backdrop-filter:grayscale(1);-webkit-backdrop-filter:grayscale(1);z-index:1}.phero .wrap{z-index:3}.phero::after{z-index:2}
-.phero .kick{display:block;margin-bottom:10px}
+.phero{filter:none}.phero[data-hdr="partners"]::before,.phero[data-hdr="competition"]::before{display:none}.phero[data-hdr="partners"]{background-position:center 100%}.phero[data-hdr="competition"]{background-position:center 76%}#cbg{background-position:center 15%}.phero[data-hdr="partners"]::after,.phero[data-hdr="competition"]::after{background:linear-gradient(180deg,rgba(var(--deep-rgb),.45) 0%,rgba(var(--deep-rgb),0) 35%,rgba(var(--deep-rgb),.1) 65%,rgba(var(--deep-rgb),.75) 100%)}.phero::before{content:"";position:absolute;inset:0;backdrop-filter:grayscale(1);-webkit-backdrop-filter:grayscale(1);z-index:1}.phero .wrap{z-index:3}.phero::after{z-index:2}
 
-/* home hero */
 .hero{position:relative;height:100vh;min-height:620px;display:flex;align-items:flex-end;justify-content:center;text-align:center;color:#fff;background:var(--deep);overflow:hidden}
 .hero .bg{position:absolute;inset:-2%;background-size:cover;background-position:58% 45%;filter:grayscale(.2) contrast(1.05) brightness(.95);transform:scale(1.02);animation:kb 24s ease-in-out infinite alternate}
 @keyframes kb{to{transform:scale(1.07)}}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(var(--deep-rgb),.5) 0%,rgba(var(--deep-rgb),0) 22%,rgba(var(--deep-rgb),0) 55%,rgba(var(--deep-rgb),.92) 100%)}
 .hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:84px}
-@media(min-width:900px){.hero{justify-content:flex-end}.hero .wrap{text-align:right;max-width:1280px;margin:0 auto;padding-bottom:70px}.hero h1{font-size:clamp(40px,4vw,60px)!important;margin-bottom:14px!important}.hero .lines{font-size:12px!important;line-height:2!important}.hero .bg{background-position:30% 45%}.hero::after{background:linear-gradient(180deg,rgba(var(--deep-rgb),.5) 0%,rgba(var(--deep-rgb),0) 22%,rgba(var(--deep-rgb),0) 50%,rgba(var(--deep-rgb),.9) 100%),linear-gradient(90deg,rgba(var(--deep-rgb),0) 45%,rgba(var(--deep-rgb),.55) 100%)}}
+@media(min-width:900px){.hero{justify-content:flex-end}.hero .wrap{text-align:left;max-width:calc(1380px + 2*var(--side));margin:0 auto;padding-bottom:16px}.hero h1{font-size:clamp(40px,4vw,60px)!important;margin-bottom:14px!important}.hero .lines{font-size:12px!important;line-height:2!important}.hero .bg{background-position:30% 45%}.hero::after{background:linear-gradient(180deg,rgba(var(--deep-rgb),.5) 0%,rgba(var(--deep-rgb),0) 22%,rgba(var(--deep-rgb),0) 50%,rgba(var(--deep-rgb),.9) 100%),linear-gradient(270deg,rgba(var(--deep-rgb),0) 45%,rgba(var(--deep-rgb),.55) 100%)}}
 .hero h1{font-size:clamp(38px,5vw,70px);font-weight:200;margin:0 0 22px;letter-spacing:.02em}
-.hero h1 span{color:#fff}
 .hero .lines{font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.88);line-height:2.1}
 .hero .lines b{font-weight:400;color:var(--or)}
-.hero p.sub{display:none}
-.scroll{position:absolute;z-index:2;left:50%;bottom:22px;transform:translateX(-50%);width:22px;height:36px;border:2px solid rgba(255,255,255,.6);border-radius:12px}
-.scroll::after{content:"";position:absolute;left:50%;top:7px;width:3px;height:7px;background:#fff;border-radius:2px;transform:translateX(-50%);animation:sc 1.6s infinite}
 @keyframes sc{0%{opacity:0;transform:translate(-50%,0)}40%{opacity:1}100%{opacity:0;transform:translate(-50%,10px)}}
 
-/* titles */
 .honours{background:var(--deep);color:#fff;padding:110px 0}
-.honours .hgrid{display:grid;grid-template-columns:1fr 1.05fr;gap:70px;align-items:center}
+.honours .hgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center;max-width:calc(1380px + 2*var(--side));padding:0 var(--side)}
+.honours .slider.small{aspect-ratio:3/2;min-height:440px}
+@media(max-width:860px){.honours .slider.small{min-height:0;aspect-ratio:4/3}}
 .tgroup+.tgroup{margin-top:48px}
-.tgroup h2{font-size:clamp(30px,3.4vw,44px);margin-bottom:18px;font-weight:200}
-.medal{display:flex;align-items:center;gap:16px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.tgroup h2{font-size:clamp(24px,2.6vw,34px);margin-bottom:14px;font-weight:200}
+.medal{display:flex;align-items:center;gap:16px;padding:9px 0}
 .medal:last-child{border:0}
-.medal i{flex:0 0 42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:400 16px Jost,Inter,sans-serif;position:relative;overflow:hidden;isolation:isolate}
-.medal i::before{content:"";position:absolute;inset:3px;border-radius:50%;z-index:-1}
-.medal i::after{content:"";position:absolute;top:-60%;left:-80%;width:50%;height:220%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.85),transparent);transform:rotate(25deg);animation:sheen 4.5s ease-in-out infinite}
-.medal:nth-child(3) i::after{animation-delay:.6s}.medal:nth-child(4) i::after{animation-delay:1.2s}.medal:nth-child(5) i::after{animation-delay:1.8s}
 @keyframes sheen{0%,60%{left:-80%}85%,100%{left:140%}}
-.medal i.g{background:conic-gradient(from 200deg,#fff6c9,#e9b93f,#a8761a,#f7dc84,#c8901f,#fff2b3,#e9b93f,#fff6c9);color:#4a3200;box-shadow:0 0 0 1px rgba(255,215,120,.5),0 4px 14px rgba(233,185,63,.45),inset 0 1px 2px rgba(255,255,255,.8)}
-.medal i.g::before{background:radial-gradient(circle at 32% 28%,#fff8d6 0%,#f5d36b 28%,#d9a530 60%,#9c6b12 100%);box-shadow:inset 0 -2px 3px rgba(90,55,0,.35),inset 0 2px 3px rgba(255,255,255,.7)}
-.medal i.s{background:conic-gradient(from 200deg,#ffffff,#b9c3ca,#6f7b83,#e6ebee,#8e9aa2,#ffffff,#b9c3ca,#ffffff);color:#26323a;box-shadow:0 0 0 1px rgba(220,228,233,.5),0 4px 14px rgba(190,205,215,.35),inset 0 1px 2px rgba(255,255,255,.9)}
-.medal i.s::before{background:radial-gradient(circle at 32% 28%,#ffffff 0%,#e3e8eb 30%,#a9b4bb 62%,#6c7880 100%);box-shadow:inset 0 -2px 3px rgba(30,40,48,.3),inset 0 2px 3px rgba(255,255,255,.8)}
-.medal i.b{background:conic-gradient(from 200deg,#ffe0c4,#c98250,#7d4420,#eab58b,#a3602f,#ffe0c4);color:#3a1a05;box-shadow:0 0 0 1px rgba(230,170,120,.45),0 4px 14px rgba(200,120,70,.35)}
-.medal i.b::before{background:radial-gradient(circle at 32% 28%,#ffe6cf 0%,#e2a273 30%,#b06a38 62%,#6e3a17 100%);box-shadow:inset 0 -2px 3px rgba(60,25,5,.35),inset 0 2px 3px rgba(255,255,255,.6)}
+.medal .mimg{flex:0 0 40px;width:40px;height:40px;object-fit:fill;border-radius:50%}
 .medal span{font-size:13px;font-weight:400;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.88)}
 @media(max-width:860px){.honours .hgrid{grid-template-columns:1fr;gap:50px}}
 
-/* slider */
 .slider{position:relative;overflow:hidden;background:#000;border-radius:4px}
 .slider .track{display:flex;height:100%;transition:transform .7s cubic-bezier(.65,0,.35,1)}
 .slider .track img{flex:0 0 100%;width:100%;height:100%;object-fit:cover}
-.slider .nav{position:absolute;right:18px;bottom:18px;display:flex;gap:8px;z-index:2}
-.slider button{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(0,0,0,.25);backdrop-filter:blur(6px);color:#fff;font-size:20px;cursor:pointer;transition:.2s}
-.slider button:hover{background:#fff;color:var(--ink)}
-.slider .dots{position:absolute;left:20px;bottom:30px;display:flex;gap:6px;z-index:2}
-.slider .dots b{width:18px;height:2px;background:rgba(255,255,255,.4);transition:.3s}
-.slider .dots b.on{width:34px;background:#fff}
+.slider .dots{position:absolute;left:50%;transform:translateX(-50%);bottom:14px;display:flex;gap:6px;z-index:2}
+.slider .dots{gap:8px!important}.slider .dots b{width:22px;height:3px;border-radius:2px;background:rgba(255,255,255,.45);transition:.3s;cursor:pointer;position:relative}.slider .dots b::before{content:"";position:absolute;inset:-12px -4px}.slider .dots b:hover{background:rgba(255,255,255,.85)}
+.slider .dots b.on{width:40px;background:#fff}
 .slider.small{aspect-ratio:4/3.3}
 .slider.full{height:min(60vw,680px);border-radius:0}
 
-/* section heads */
 .shead{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:34px;flex-wrap:wrap}
 .shead h2{font-size:clamp(34px,4vw,50px);color:var(--teal);position:relative;padding-bottom:18px}.shead h2::after{content:"";position:absolute;left:0;bottom:0;width:46px;height:2px;background:var(--or)}
 .shead a.more{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);border-bottom:2px solid var(--or);padding-bottom:4px}
@@ -431,24 +428,20 @@ header.solid .burger{color:#fff}
 .insta .grid a.igcta{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;border:1px solid rgba(255,255,255,.25);color:#fff;text-align:center;padding:10px}.insta .grid a.igcta span{font-size:13px;letter-spacing:.04em;opacity:.85}.insta .grid a.igcta b{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--or)}.insta .grid a.igcta:hover{background:rgba(255,255,255,.06)}
 @media(max-width:760px){.insta .grid{grid-template-columns:repeat(3,1fr)}}
 
-/* strip + footer */
-.strip{border-top:1px solid var(--line);padding:46px 28px;background:#fff}
+.strip{padding:46px 28px;background:#fff}
 .strip p{text-align:center;margin-bottom:26px}
 .strip .in{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:26px 46px}
 .strip img{height:38px;width:auto;filter:grayscale(1);opacity:.55;transition:.3s}
 .strip img.big{height:46px}
 .strip a:hover img{filter:none;opacity:1}
-footer{background:var(--deep);color:rgba(255,255,255,.75);padding:50px 0 34px}
-footer .top{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;padding-bottom:30px;border-bottom:1px solid rgba(255,255,255,.1)}
-footer .brand{font-size:34px;color:#fff}
-footer .brand span{color:var(--or)}
+footer{background:#fff;color:var(--mut);padding:6px 0 18px}
+footer .top{display:flex;justify-content:center;align-items:center}
 .soc{display:flex;gap:10px}
-.soc a{width:40px;height:40px;border:1px solid rgba(255,255,255,.25);border-radius:50%;display:flex;align-items:center;justify-content:center;transition:.25s}
-.soc a:hover{background:var(--or);border-color:var(--or)}
-.soc svg{width:16px;height:16px;fill:#fff}
+.soc a{width:40px;height:40px;border:0;border-radius:50%;display:flex;align-items:center;justify-content:center;transition:.25s}
+.soc a:hover{background:none}
+.soc svg{width:19px;height:19px;fill:#5a5a5a;opacity:.55;transition:.3s}.soc a:hover svg{opacity:1}.soc a[aria-label=Instagram]:hover svg{fill:#E4405F}.soc a[aria-label=Facebook]:hover svg{fill:#1877F2}.soc a[aria-label=YouTube]:hover svg{fill:#FF0000}
 footer .bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:22px;font-size:12px;letter-spacing:.06em}
 
-/* about */
 .about{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:start;padding:100px 0 40px}
 .about .txt p{color:#2b3a3f;margin-bottom:16px}
 .about .txt p:nth-child(-n+2){font-family:Jost,Inter,sans-serif;font-weight:300;font-size:32px;line-height:1.15;color:var(--teal);margin-bottom:4px}
@@ -463,18 +456,6 @@ footer .bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;p
 .fact .t{font-size:13.5px;font-weight:600;line-height:1.55;color:var(--ink)}
 @media(max-width:900px){.about{grid-template-columns:1fr;gap:50px}.facts{grid-template-columns:repeat(2,1fr)}}
 
-/* gear */
-.gcat{padding:80px 0 10px}
-.gcat .shead{margin-bottom:26px}
-.gitems{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
-.gitem{background:var(--soft);border-radius:6px;padding:26px 22px 22px;transition:.3s}
-.gitem:hover{transform:translateY(-4px);box-shadow:0 20px 40px -20px rgba(0,30,40,.3);background:#fff}
-.gitem .im{height:220px;display:flex;align-items:center;justify-content:center;margin-bottom:18px;mix-blend-mode:multiply}
-.gitem img{max-height:100%;width:auto;object-fit:contain}
-.gitem span{display:block;font-weight:600;font-size:14px;border-top:1px solid #dfe4e6;padding-top:14px}
-.gear-end{height:100px}
-
-/* competition */
 .cal{padding:100px 0 30px}
 .crow{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:22px 0;border-bottom:1px solid var(--line);align-items:center}
 .crow:first-of-type{border-top:1px solid var(--line)}
@@ -482,30 +463,27 @@ footer .bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;p
 .crow .e{font-weight:500;font-size:16px}
 .res{padding:70px 0 110px}
 .acc .item{border-bottom:1px solid var(--line)}
-.acc .item:first-child{border-top:1px solid var(--line)}
+
 .acc .head{display:flex;justify-content:space-between;align-items:center;padding:22px 4px;cursor:pointer;user-select:none}
 .acc .head span{font-size:40px;color:var(--teal);transition:color .2s}
 .acc .head:hover span{color:var(--or)}
-.acc .head small{font-size:12px;color:var(--mut);letter-spacing:.12em;text-transform:uppercase;margin-left:16px;font-style:normal;font-family:Inter}
 .acc .head b{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-weight:400;font-size:20px;color:var(--teal);transition:.3s}
 .acc .item.open .head b{transform:rotate(45deg);background:var(--teal);color:#fff;border-color:var(--teal)}
 .acc .body{display:none;padding:0 4px 30px}
 .acc .item.open .body{display:block}
 .acc .gt{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin:18px 0 8px}
 .rl{display:flex;align-items:center;gap:16px;padding:9px 0}
-.rk{flex:0 0 46px;height:30px;border-radius:30px;background:var(--soft);display:flex;align-items:center;justify-content:center;font:400 16px Jost,Inter,sans-serif;color:var(--teal)}
-.rk.g{background:linear-gradient(135deg,#fff3c0 0%,#f2cd5c 22%,#c8901f 48%,#f7dc84 68%,#a8761a 100%);color:#3d2900;box-shadow:0 3px 10px rgba(200,145,30,.35),inset 0 1px 1px rgba(255,255,255,.8),inset 0 -1px 2px rgba(90,55,0,.3)}
-.rk.s{background:linear-gradient(135deg,#ffffff 0%,#dfe5e9 22%,#8f9ba3 48%,#eef2f4 68%,#77838b 100%);color:#1f2a31;box-shadow:0 3px 10px rgba(120,135,145,.3),inset 0 1px 1px rgba(255,255,255,.9),inset 0 -1px 2px rgba(30,40,48,.25)}
-.rk.b{background:linear-gradient(135deg,#ffe2c8 0%,#e2a273 22%,#9c5a2c 48%,#eab58b 68%,#7d4420 100%);color:#2e1405;box-shadow:0 3px 10px rgba(170,95,45,.3),inset 0 1px 1px rgba(255,255,255,.7),inset 0 -1px 2px rgba(60,25,5,.3)}
+.rkm{flex:0 0 34px;width:34px;height:34px;position:relative;display:block}
+.rkimg{width:34px;height:34px;border-radius:50%;object-fit:fill}
+.rk{flex:0 0 34px;width:34px;height:34px;border-radius:50%;font-size:14px!important;background:var(--soft);display:flex;align-items:center;justify-content:center;font:400 16px Jost,Inter,sans-serif;color:var(--teal)}
 .rl p{font-size:14.5px}
 @media(max-width:640px){.crow{grid-template-columns:1fr;gap:4px}}
 
-/* partners */
 .pintro{font-family:Jost,Inter,sans-serif;font-weight:300;font-size:clamp(24px,3vw,32px);line-height:1.2;color:var(--teal);max-width:900px;padding:100px 0 30px}
 .pgroup{padding:50px 0 20px}
-.prow{display:grid;grid-template-columns:340px 1fr;gap:60px;align-items:center;padding:34px 0;border-top:1px solid var(--line)}
-.prow .lg{background:var(--soft);border-radius:6px;height:170px;display:flex;align-items:center;justify-content:center;padding:28px;transition:.3s}
-.prow .lg:hover{background:#fff;box-shadow:0 18px 40px -20px rgba(0,30,40,.3)}
+.prow{display:grid;grid-template-columns:340px 1fr;gap:60px;align-items:center;padding:34px 0}
+.prow .lg{background:transparent;border:0;border-radius:6px;height:170px;display:flex;align-items:center;justify-content:center;padding:28px;transition:.3s}
+.prow .lg:hover{background:transparent;box-shadow:none;transform:scale(1.04)}.prow .lg{transition:transform .3s}
 .prow .lg img{max-height:100%;max-width:100%;width:auto;mix-blend-mode:multiply}
 .prow h3{font-size:30px;color:var(--ink);margin-bottom:10px}
 .prow p{color:#3d4b50;font-size:14.5px}
@@ -513,10 +491,13 @@ footer .bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;p
 .p-end{height:90px}
 @media(max-width:820px){.prow{grid-template-columns:1fr;gap:22px}}
 
-/* contact */
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:70px;padding:100px 0 90px;align-items:start}
-.contact .addr{white-space:pre-line;font-size:17px;line-height:1.7;margin:18px 0 30px}
-.contact .mail{font-weight:600;color:var(--teal);border-bottom:2px solid var(--or)}
+.contact{max-width:760px;margin:0 auto;padding:100px 0 100px}
+.contact .chead{text-align:center;margin-bottom:36px}
+.contact .chead h2{font-size:clamp(34px,4vw,50px);color:var(--teal);margin-top:0;position:relative;padding-bottom:18px}.contact .chead h2::after{content:"";position:absolute;left:50%;bottom:0;width:46px;height:2px;margin-left:-23px;background:var(--or)}
+.contact form{background:var(--soft);border-radius:10px;padding:38px 40px 34px;box-shadow:0 24px 50px -30px rgba(0,30,40,.35)}
+.contact .fbot{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:6px}
+.contact .fbot button{margin-top:0}
+@media(max-width:600px){.contact form{padding:26px 20px 24px}}
 .contact form{display:grid;gap:14px}
 .contact .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .contact input,.contact textarea{width:100%;border:0;border-bottom:1.5px solid #cfd7da;background:transparent;padding:14px 2px;font:15px Inter;color:var(--ink);transition:border .2s;outline:0}
@@ -524,12 +505,19 @@ footer .bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;p
 .contact textarea{height:140px;resize:vertical}
 .contact button{justify-self:start;margin-top:10px;background:var(--teal);color:#fff;border:0;border-radius:40px;padding:15px 34px;font:600 12px Inter;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;transition:.25s}
 .contact button:hover{background:var(--or)}
-.chero{background:var(--deep);padding:110px 24px 70px;text-align:center}.chero img{display:block;width:100%;max-width:1100px;margin:0 auto;border-radius:6px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}@media(max-width:700px){.chero{padding:90px 14px 40px}}
-.acard{border-bottom:1px solid #e3e8ea;padding:90px 0 100px;text-align:center}.acard h2{margin:10px 0 40px}.acard img{display:block;width:100%;max-width:860px;margin:0 auto;border-radius:6px;box-shadow:0 30px 60px -25px rgba(var(--deep-rgb),.45)}.acard .dl{display:inline-block;margin-top:34px;background:var(--teal);color:#fff;border-radius:40px;padding:15px 34px;font:600 12px Inter;letter-spacing:.18em;text-transform:uppercase;transition:background .2s}.acard .dl:hover{background:var(--or)}
+.chero{background:radial-gradient(ellipse at 50% 40%,#0d3a47 0%,var(--deep) 70%);padding:120px 24px 80px;text-align:center;overflow:hidden}
+.card3d{position:relative;max-width:900px;margin:0 auto;perspective:1800px}
+.cardin{position:relative;transform-style:preserve-3d;transform:rotateX(10deg) rotateY(-14deg) rotateZ(1.5deg);transition:transform .25s ease-out;border-radius:8px;will-change:transform}
+.chero .cardin img{display:block;width:100%;border-radius:8px;box-shadow:1px 1px 0 #e9ecee,2px 2px 0 #d9dee1,3px 3px 0 #c9d0d4,4px 4px 0 #b9c1c6,5px 5px 0 #a9b2b8,10px 18px 24px rgba(0,0,0,.35),30px 50px 70px rgba(0,0,0,.55),60px 90px 120px rgba(0,0,0,.45)}
+.cardin .glare{position:absolute;inset:0;border-radius:8px;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.28) 0%,rgba(255,255,255,0) 35%,rgba(255,255,255,0) 70%,rgba(255,255,255,.08) 100%);mix-blend-mode:screen}
+.card3d .floor{position:absolute;left:8%;right:8%;bottom:-46px;height:40px;border-radius:50%;background:rgba(0,0,0,.55);filter:blur(22px);z-index:-1}
+.autotxt{max-width:640px;margin:90px auto 0;color:rgba(255,255,255,.88)}
+.autotxt p{font-family:Jost,Inter,sans-serif;font-weight:300;font-size:clamp(20px,2.4vw,26px);line-height:1.35;color:#fff;margin:12px 0 22px}
+.autotxt .autoaddr{font-family:Inter,sans-serif;font-size:16px;font-weight:400;line-height:1.7;color:rgba(255,255,255,.8);margin:0}
+@media(max-width:700px){.cardin{transform:rotateX(8deg) rotateY(-8deg) rotateZ(1deg)}.autotxt{margin-top:70px}}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}@media(max-width:700px){.chero{padding:90px 14px 40px}}
 .note{font-size:13px;color:var(--mut)}
-@media(max-width:860px){.contact{grid-template-columns:1fr;gap:40px}.contact .two{grid-template-columns:1fr}}
+@media(max-width:860px){.contact .two{grid-template-columns:1fr}}
 
-/* news */
 .news-home{padding:100px 0 0}
 .ncards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
 .ncard{background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;transition:.3s}
@@ -566,15 +554,6 @@ footer .bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;p
 @media(max-width:640px){.prs{grid-template-columns:1fr 34px}.prs .pd{grid-column:1/-1}}
 @media(max-width:860px){.post{grid-template-columns:1fr;gap:28px}}
 
-.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
-.slot{background:var(--soft);border-radius:6px;overflow:hidden;position:relative}
-.slot img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.slot .no{position:absolute;top:10px;left:10px;min-width:44px;height:44px;padding:0 8px;border-radius:30px;background:var(--or);color:#fff;font:500 24px Jost,Inter,sans-serif;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(0,0,0,.3)}
-.slot .lb{padding:12px 14px;font-size:13px;font-weight:600;line-height:1.4}
-.slot .lb small{display:block;color:var(--mut);font-weight:500}
-.slot.sec{grid-column:1/-1;background:none;font:600 12px Inter;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);padding:18px 0 0}
-
-/* tiles */
 .tiles{background:var(--deep);padding:0 0 110px}
 .tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
 .tile{position:relative;aspect-ratio:4/5;display:block;clip-path:polygon(14% 0,100% 0,86% 100%,0 100%);overflow:hidden}
@@ -588,9 +567,12 @@ footer .bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;p
 
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
 .reveal.in{opacity:1;transform:none}
+footer .bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:22px;margin-top:26px;border-top:1px solid rgba(255,255,255,.1);font-size:12px;letter-spacing:.06em;color:rgba(255,255,255,.7)}footer .bot a:hover{color:#fff}
+.legal{max-width:780px;padding:130px 0 90px}.legal h1{font-size:clamp(36px,4.4vw,54px);color:var(--teal);margin-bottom:30px}.legal h2{font-family:Jost,Inter,sans-serif;font-weight:400;font-size:24px;color:var(--teal);margin:34px 0 10px}.legal p{color:#2b3a3f;margin-bottom:12px;white-space:pre-line}.legal a{color:var(--teal);border-bottom:1px solid var(--or)}
 </style>
 </head>
 <body>
+<noscript><p style="padding:20px;font-family:sans-serif">Please enable JavaScript to view this website. / Bitte JavaScript aktivieren. Kontakt: gian@stragiotti.ch</p></noscript>
 
 <header id="hdr"><div class="in">
   <a class="logo" href="#home"><img src="img/logo_white.png" alt="flying Gian Andrea"></a>
@@ -599,13 +581,17 @@ footer .bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;p
 </div></header>
 
 <main>
-  <!-- HOME -->
   <section class="page" id="p-home">
     <div class="hero" id="hero"><div class="bg" id="herobg"></div><div class="wrap">
       <h1 class="disp">Gian Andrea Stragiotti</h1>
       <div class="lines" id="herolines"></div>
-      <p class="sub" id="herosub"></p>
-    </div><div class="scroll"></div></div>
+      
+    </div></div>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+      <linearGradient id="mg-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3c0"/><stop offset=".35" stop-color="#f2cd5c"/><stop offset=".7" stop-color="#c8901f"/><stop offset="1" stop-color="#8a5e12"/></linearGradient>
+      <linearGradient id="mg-s" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#dfe5e9"/><stop offset=".7" stop-color="#9aa6ae"/><stop offset="1" stop-color="#5f6b73"/></linearGradient>
+      <linearGradient id="mg-b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe2c8"/><stop offset=".35" stop-color="#e2a273"/><stop offset=".7" stop-color="#a8642f"/><stop offset="1" stop-color="#6b3816"/></linearGradient>
+    </defs></svg>
     <div class="honours"><div class="wrap hgrid">
       <div id="titles" class="reveal"></div>
       <div class="slider small reveal" data-slides="homeSlider"></div>
@@ -621,24 +607,17 @@ footer .bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;p
     </div></div>
   </section>
 
-  <!-- BILDER-UEBERSICHT (nicht im Menue, Adresse #bilder) -->
-  <section class="page" id="p-bilder">
-    <div class="wrap" style="padding:120px 28px 80px"><span class="kick">Bild-Nummern</span><h2 class="disp" style="font-size:56px;color:var(--teal);margin:6px 0 10px">Alle Bildplätze</h2>
-    <p style="color:var(--mut);max-width:640px;margin-bottom:34px">Schick Claude ein Bild mit der Nummer, z.B. «Bild 1». Quer = Querformat, Hoch = Hochformat.</p>
-    <div class="slots" id="slots"></div></div>
-  </section>
+  
 
-  <!-- NEWS -->
   <section class="page" id="p-news">
-    <div class="phero" data-hdr="news"><div class="wrap"><span class="kick" data-t="latest"></span><h1 class="disp">News</h1></div></div>
+    <div class="phero" data-hdr="news"><div class="wrap"><h1 class="disp">News</h1></div></div>
     <div class="wrap" id="posts"></div>
     <div class="wrap press-wrap"><div class="shead reveal"><div><span class="kick" data-t="pressKick"></span><h2 class="disp" data-t="press"></h2></div></div><div id="press"></div></div>
     <div class="news-end"></div>
   </section>
 
-  <!-- ABOUT -->
   <section class="page" id="p-about">
-    <div class="phero" data-hdr="about"><div class="wrap"><span class="kick">Gian Andrea Stragiotti</span><h1 class="disp" data-t="about"></h1></div></div>
+    <div class="phero" data-hdr="about"><div class="wrap"><h1 class="disp" data-t="about"></h1></div></div>
     <div class="wrap">
       <div class="about"><div class="txt reveal" id="abouttxt"></div><div class="pic reveal" id="aboutpic"></div></div>
       <div class="facts" id="facts"></div>
@@ -647,9 +626,8 @@ footer .bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;p
   </section>
 
 
-  <!-- COMPETITION -->
   <section class="page" id="p-competition">
-    <div class="phero" data-hdr="competition"><div class="wrap"><span class="kick" data-t="compKick"></span><h1 class="disp" data-t="competition"></h1></div></div>
+    <div class="phero" data-hdr="competition"><div class="wrap"><h1 class="disp" data-t="competition"></h1></div></div>
     <div class="wrap">
       <div class="cal"><div class="shead reveal"><h2 class="disp" id="caltitle"></h2></div><div id="cal"></div></div>
       <div class="res"><div class="shead reveal"><h2 class="disp" data-t="results"></h2></div><div class="acc" id="acc"></div></div>
@@ -657,37 +635,68 @@ footer .bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;p
     <div class="slider full" data-slides="competitionSlider"></div>
   </section>
 
-  <!-- PARTNERS -->
   <section class="page" id="p-partners">
-    <div class="phero" data-hdr="partners"><div class="wrap"><span class="kick" data-t="thanks"></span><h1 class="disp" data-t="partners"></h1></div></div>
+    <div class="phero" data-hdr="partners"><div class="wrap"><h1 class="disp" data-t="partners"></h1></div></div>
     <div class="wrap"><p class="pintro reveal" id="pintro"></p><div id="plist"></div></div><div class="p-end"></div>
   </section>
 
-  <!-- CONTACT -->
   <section class="page" id="p-contact">
-    <div class="chero" id="cbg"><img src="img/autogrammkarte.jpg" alt="Gian Andrea Stragiotti – Autogrammkarte"><h1 class="sr" data-t="contact"></h1></div>
+    <div class="chero" id="cbg"><div class="card3d" id="card3d"><div class="cardin"><img src="img/autogrammkarte.jpg" alt="Gian Andrea Stragiotti – Autogrammkarte"><span class="glare"></span></div><span class="floor"></span></div><h1 class="sr" data-t="contact"></h1>
+      <div class="autotxt"><span class="kick" data-t="autoTitle"></span><p data-t="autoText"></p><p class="autoaddr">Gian Stragiotti<br>Sunnerainstrasse 25<br>8309 Nürensdorf<br>Schweiz</p></div></div>
     <div class="wrap"><div class="contact">
-      <div class="reveal"><span class="kick">Stragiotti Sports</span><p class="addr" id="addr"></p><a class="mail" id="mail"></a></div>
+      <div class="chead reveal"><h2 class="disp" data-t="getInTouch"></h2></div>
       <form id="cform" class="reveal">
         <div class="two"><input name="name" required><input name="mail" type="email" required></div>
         <input name="subject"><textarea name="message" required></textarea>
-        <button type="submit" data-t="submit"></button><p class="note" id="cnote"></p>
+        <div class="fbot"><p class="note" id="cnote"></p><button type="submit" data-t="submit"></button></div>
       </form>
     </div>
     </div>
   </section>
+  <section class="page" id="p-legal"><div class="wrap"><div class="legal" id="legaltxt"></div></div></section>
 </main>
 
-<div class="strip"><p class="kick" data-t="thanks"></p><div class="in" id="strip"></div></div>
+<div class="strip"><p class="kick" data-t="partners"></p><div class="in" id="strip"></div></div>
 <footer><div class="wrap">
-  <div class="top"><div class="brand disp">Gian Andrea <span>Stragiotti</span></div><div class="soc" id="soc"></div></div>
-  <div class="bot"><span>© <span id="yr"></span> Gian Andrea Stragiotti</span><span id="credit"></span></div>
+  <div class="top"><div class="soc" id="soc"></div></div>
+  <div class="bot"><span>© <span id="yr"></span> Gian Andrea Stragiotti</span><a href="#legal" data-t="legal"></a></div>
 </div></footer>
 
 <script>
 const T={
- en:{autoKick:"For you",autoTitle:"Autograph card",autoDl:"Download",lines:["Swiss Kiteboarder","European Champion <b>2026</b> · Vice World Champion <b>2026</b>","Road to LA 2028"],home:"Home",news:"News",press:"In the media",pressKick:"Press & TV",latest:"Latest updates",allnews:"All news",about:"About",gear:"Gear",competition:"Competition",partners:"Partners",contact:"Contact",lang:"DE",results:"Results",submit:"Send message",follow:"Follow me",sub:"European Champion 2026 · Vice World Champion 2026 · 4x Youth World Champion · Formula Kite",gearKick:"My equipment",compKick:"Calendar & results",thanks:"Thank you to my partners",getInTouch:"Get in touch",visit:"Visit website",ph:{name:"Name",mail:"E-mail",subject:"Subject",message:"Message"},sent:"Your mail app opens with the message. If not, write to: "},
- de:{autoKick:"Für dich",autoTitle:"Autogrammkarte",autoDl:"Herunterladen",lines:["Swiss Kiteboarder","Europameister <b>2026</b> · Vize-Weltmeister <b>2026</b>","Road to LA 2028"],home:"Home",news:"News",press:"In den Medien",pressKick:"Presse & TV",latest:"Neuigkeiten",allnews:"Alle News",about:"Über Mich",gear:"Material",competition:"Wettkämpfe",partners:"Partner",contact:"Kontakt",lang:"EN",results:"Resultate",submit:"Nachricht senden",follow:"Folge mir",sub:"Europameister 2026 · Vize-Weltmeister 2026 · 4x Jugendweltmeister · Formula Kite",gearKick:"Mein Material",compKick:"Kalender & Resultate",thanks:"Danke an meine Partner",getInTouch:"Schreib mir",visit:"Zur Website",ph:{name:"Name",mail:"E-Mail",subject:"Betreff",message:"Nachricht"},sent:"Dein Mailprogramm öffnet sich mit der Nachricht. Falls nicht, schreib an: "}
+ en:{legal:"Legal notice & privacy",autoTitle:"Autograph card",autoText:"I’m happy to send you a signed autograph card if you send me a stamped, self-addressed return envelope to:",lines:["Swiss Kiteboarder","European Champion <b>2026</b> · Vice World Champion <b>2026</b>","Road to LA 2028"],home:"Home",news:"News",press:"In the media",pressKick:"Press & TV",latest:"Latest updates",allnews:"All news",about:"About",competition:"Competition",partners:"Partners",contact:"Contact",lang:"DE",results:"Results",submit:"Send message",follow:"Follow me",getInTouch:"Contact me",visit:"Visit website",ph:{name:"Name",mail:"E-mail",subject:"Subject",message:"Message"},sent:"Your mail app opens with the message. If not, write to: "},
+ de:{legal:"Impressum & Datenschutz",autoTitle:"Autogrammkarte",autoText:"Gerne sende ich dir eine Autogrammkarte, wenn du mir ein frankiertes Rückantwortcouvert zusendest. Meine Adresse:",lines:["Swiss Kiteboarder","Europameister <b>2026</b> · Vize-Weltmeister <b>2026</b>","Road to LA 2028"],home:"Home",news:"News",press:"In den Medien",pressKick:"Presse & TV",latest:"Neuigkeiten",allnews:"Alle News",about:"Über Mich",competition:"Wettkämpfe",partners:"Partner",contact:"Kontakt",lang:"EN",results:"Resultate",submit:"Nachricht senden",follow:"Folge mir",getInTouch:"Kontaktier mich",visit:"Zur Website",ph:{name:"Name",mail:"E-Mail",subject:"Betreff",message:"Nachricht"},sent:"Dein Mailprogramm öffnet sich mit der Nachricht. Falls nicht, schreib an: "}
+};
+
+const LEGAL={
+ de:`<h1 class="disp">Impressum &amp; Datenschutz</h1>
+<h2>Impressum</h2><p>Stragiotti Sports
+Gian Andrea Stragiotti
+Sunnerainstrasse 25
+CH-8309 Nürensdorf
+E-Mail: <a href="mailto:gian@stragiotti.ch">gian@stragiotti.ch</a></p>
+<p>Verantwortlich für den Inhalt: Gian Andrea Stragiotti</p>
+<h2>Bildnachweis</h2><p>Wettkampffotos: IKA Media / Robert Hajduk, World Sailing sowie die jeweils im Bild genannten Fotografen.</p>
+<h2>Datenschutz</h2><p>Diese Website setzt keine Cookies, verwendet keine Analyse- oder Tracking-Dienste und lädt keine Schriften oder Skripte von Drittanbietern. Alle Schriften und Bilder werden direkt von diesem Server geladen.</p>
+<p>Beim Aufruf der Website speichert der Hosting-Anbieter technisch notwendige Server-Logdaten (z. B. IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser). Diese Daten dienen nur dem sicheren Betrieb der Website.</p>
+<p>Die gewählte Sprache (DE/EN) wird lokal in deinem Browser gespeichert und nicht übermittelt.</p>
+<p>Das Kontaktformular öffnet dein eigenes E-Mail-Programm. Es werden keine Daten über diese Website gespeichert. Deine Nachricht und deine E-Mail-Adresse verwende ich nur, um dir zu antworten.</p>
+<p>Links zu Instagram, Facebook, YouTube, Medien und Partnern führen auf externe Websites. Dort gelten deren eigene Datenschutzbestimmungen.</p>
+<p>Fragen zum Datenschutz oder Auskunftsbegehren: <a href="mailto:gian@stragiotti.ch">gian@stragiotti.ch</a></p>`,
+ en:`<h1 class="disp">Legal notice &amp; privacy</h1>
+<h2>Legal notice</h2><p>Stragiotti Sports
+Gian Andrea Stragiotti
+Sunnerainstrasse 25
+CH-8309 Nürensdorf, Switzerland
+Email: <a href="mailto:gian@stragiotti.ch">gian@stragiotti.ch</a></p>
+<p>Responsible for content: Gian Andrea Stragiotti</p>
+<h2>Photo credits</h2><p>Competition photos: IKA Media / Robert Hajduk, World Sailing and the photographers credited in the images.</p>
+<h2>Privacy</h2><p>This website does not set cookies, uses no analytics or tracking services and loads no fonts or scripts from third parties. All fonts and images are served directly from this server.</p>
+<p>When you visit the website, the hosting provider stores technically necessary server log data (e.g. IP address, date and time, page visited, browser). This data is only used to operate the website securely.</p>
+<p>Your language choice (DE/EN) is stored locally in your browser and is not transmitted.</p>
+<p>The contact form opens your own email program. No data is stored by this website. I only use your message and email address to reply to you.</p>
+<p>Links to Instagram, Facebook, YouTube, media and partners lead to external websites, where their own privacy policies apply.</p>
+<p>Questions about privacy or requests for information: <a href="mailto:gian@stragiotti.ch">gian@stragiotti.ch</a></p>`
 };
 const PAGES=["home","about","competition","news","partners","contact"];
 const ICONS={
@@ -703,7 +712,6 @@ const ICONS={
 const SOC={
  ig:'<path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/>',
  fb:'<path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/>',
- vi:'<path d="M23.5 6.9c-.1 2.3-1.7 5.4-4.8 9.4-3.2 4.1-5.9 6.2-8.1 6.2-1.4 0-2.5-1.3-3.4-3.8L5.4 11.8C4.8 9.3 4 8 3.3 8c-.2 0-.8.4-1.8 1.1L.5 7.8 3.9 4.8c1.5-1.3 2.7-2 3.4-2.1 1.8-.2 2.9 1 3.3 3.6.4 2.8.8 4.6.9 5.3.5 2.3 1.1 3.4 1.7 3.4.5 0 1.2-.7 2.2-2.2.9-1.5 1.5-2.6 1.5-3.4.1-1.3-.4-1.9-1.5-1.9-.5 0-1 .1-1.6.3 1.1-3.5 3.1-5.2 6.1-5.1 2.2.1 3.3 1.5 3.2 4.2z"/>',
  yt:'<path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6z"/>'
 };
 let L="en";try{L=localStorage.getItem("lang")||"en"}catch(e){}
@@ -711,19 +719,20 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const pick=v=>(v&&typeof v==="object"&&!Array.isArray(v))?(v[L]||v.en||v.de):v;
 const get=path=>path.split(".").reduce((o,k)=>o[k],SITE);
-const medalClass=s=>s.includes("🥇")?"g":s.includes("🥈")?"s":s.includes("🥉")?"b":"";
 const badge=n=>(n.source?`<span class="nsrc">${esc(n.source)}</span>`:"")+(n.video?`<span class="nplay"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>`:"");
 const rankOf=line=>{const m=line.match(/^(\d+)(st|nd|rd|th)?\b[^,]*,\s*(.*)$/i);return m?{n:+m[1],rest:m[3]}:{n:null,rest:line}};
 
 function sliders(){
   document.querySelectorAll(".slider").forEach(el=>{
     const imgs=get(el.dataset.slides);let i=0,t;
-    el.innerHTML=`<div class="track">${imgs.map(s=>`<img src="${esc(s)}" alt="" loading="lazy">`).join("")}</div><div class="dots">${imgs.map(()=>"<b></b>").join("")}</div><div class="nav"><button aria-label="Previous">←</button><button aria-label="Next">→</button></div>`;
+    el.innerHTML=`<div class="track">${imgs.map(s=>`<img src="${esc(s)}" alt="" loading="lazy">`).join("")}</div><div class="dots">${imgs.map((_,k)=>`<b role="button" aria-label="Foto ${k+1}"></b>`).join("")}</div>`;
     const tr=el.querySelector(".track"),dots=[...el.querySelectorAll(".dots b")];
     const go=n=>{i=(n+imgs.length)%imgs.length;tr.style.transform=`translateX(-${i*100}%)`;dots.forEach((d,k)=>d.classList.toggle("on",k===i))};
-    const [p,nx]=el.querySelectorAll(".nav button");
     const reset=()=>{clearInterval(t);t=setInterval(()=>go(i+1),5500)};
-    p.onclick=()=>{go(i-1);reset()};nx.onclick=()=>{go(i+1);reset()};go(0);reset();
+    dots.forEach((d,k)=>d.onclick=()=>{go(k);reset()});
+    let sx=null;el.addEventListener("touchstart",e=>{sx=e.touches[0].clientX},{passive:true});
+    el.addEventListener("touchend",e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40){go(i+(dx<0?1:-1));reset()}sx=null});
+    go(0);reset();
   });
 }
 
@@ -735,10 +744,9 @@ function render(){
   $("nav").querySelectorAll("a[data-p]").forEach(a=>a.onclick=()=>$("nav").classList.remove("open"));
 
   $("herobg").style.backgroundImage=`url("${SITE.heroImage}")`;
-  $("herolines").innerHTML=t.lines.map(l=>`<div>– ${l} –</div>`).join("");
+  $("herolines").innerHTML=t.lines.map(l=>`<div>${l}</div>`).join("");
   $("tiles").innerHTML=["about","competition","contact"].map(k=>[k,SITE.tiles[k]]).map(([p,img])=>`<a class="tile" href="#${p}"><span class="ti-im" style="background-image:url('${esc(img)}')"></span><span class="ti-lb">${t[p]}</span></a>`).join("");
-  $("herosub").textContent=t.sub;
-  $("titles").innerHTML=SITE.titles.map(x=>`<div class="tgroup"><h2 class="disp">${esc(pick(x.title))}</h2>${x.lines.map(l=>{const c=medalClass(l);const txt=l.replace(/[🥇🥈🥉]/gu,"").trim();return `<div class="medal"><i class="${c}">${c==="g"?1:c==="s"?2:c==="b"?3:""}</i><span>${esc(txt)}</span></div>`}).join("")}</div>`).join("");
+  $("titles").innerHTML=SITE.titles.map(x=>`<div class="tgroup"><h2 class="disp">${esc(pick(x.title))}</h2>${x.lines.map(l=>{const [c,txt]=l;return `<div class="medal">${c?`<img class="mimg" src="img/medal_${c}.png" alt="">`:""}<span>${esc(txt)}</span></div>`}).join("")}</div>`).join("");
   const ig=SITE.social.find(s=>s.icon==="ig");$("iglink").href=ig?ig.url:"#";
   $("insta").innerHTML=SITE.instagram.map(s=>{const im=typeof s==="string"?s:s.img,u=(typeof s==="object"&&s.url)||(ig?ig.url:"#");return `<a href="${esc(u)}" target="_blank" rel="noopener"><img src="${esc(im)}" alt=""></a>`}).join("")+`<a class="igcta" href="${esc(ig?ig.url:"#")}" target="_blank" rel="noopener"><span>@gianstragiotti</span><b>${t.follow||"Follow"} →</b></a>`;
 
@@ -756,22 +764,19 @@ function render(){
 
   $("caltitle").textContent=pick(SITE.calendarTitle);
   $("cal").innerHTML=SITE.calendar.map(([d,e])=>`<div class="crow reveal"><div class="d">${esc(d)}</div><div class="e">${esc(e)}</div></div>`).join("");
-  $("acc").innerHTML=SITE.results.map((y,n)=>{const cnt=y.groups.reduce((a,g)=>a+g.lines.length,0);return `<div class="item${n===0?" open":""}"><div class="head"><span class="disp">${esc(y.year)}<small>${cnt} ${L==="de"?"Resultate":"results"}</small></span><b>+</b></div><div class="body">${y.groups.map(g=>`${g.title?`<div class="gt">${esc(g.title)}</div>`:""}${g.lines.map(l=>{const r=rankOf(l);const c=r.n===1?"g":r.n===2?"s":r.n===3?"b":"";return `<div class="rl"><span class="rk ${c}">${r.n?r.n+".":"–"}</span><p>${esc(r.rest)}</p></div>`}).join("")}`).join("")}</div></div>`}).join("");
+  $("acc").innerHTML=SITE.results.map((y,n)=>{return `<div class="item${n===0?" open":""}"><div class="head"><span class="disp">${esc(y.year)}</span><b>+</b></div><div class="body">${y.groups.map(g=>`${g.title?`<div class="gt">${esc(g.title)}</div>`:""}${g.lines.map(l=>{const r=rankOf(l);const c=r.n===1?"g":r.n===2?"s":r.n===3?"b":"";return `<div class="rl">${c?`<span class="rkm ${c}"><img class="rkimg" src="img/medal_num_${c}.png" alt="${r.n}."></span>`:`<span class="rk">${r.n?r.n+".":"–"}</span>`}<p>${esc(r.rest)}</p></div>`}).join("")}`).join("")}</div></div>`}).join("");
   $("acc").querySelectorAll(".head").forEach(h=>h.onclick=()=>h.parentElement.classList.toggle("open"));
 
   $("pintro").textContent=pick(SITE.partnersIntro);
   $("plist").innerHTML=SITE.partners.map(g=>`<div class="pgroup"><div class="shead reveal"><h2 class="disp">${esc(pick(g.group))}</h2></div>${g.list.map(p=>`<div class="prow reveal"><a class="lg" href="${esc(p.url)}" target="_blank" rel="noopener"><img src="${esc(p.logo)}" alt="${esc(p.name)}"></a><div><h3 class="disp">${esc(p.name)}</h3><p>${esc(p[L]||p.en)}</p><a class="go" href="${esc(p.url)}" target="_blank" rel="noopener">${t.visit} →</a></div></div>`).join("")}</div>`).join("");
 
-  $("addr").textContent=SITE.contact.address.split("\n").slice(1).join("\n");
-  $("mail").textContent=SITE.contact.email;$("mail").href="mailto:"+SITE.contact.email;
   $("cform").querySelectorAll("[name]").forEach(f=>f.placeholder=t.ph[f.name]);
 
   const big=["flysurfer","oneill","skshapes"];
   const all=SITE.partners.flatMap(g=>g.list);
   $("strip").innerHTML=SITE.logoStrip.map(k=>{const p=all.find(x=>x.logo.includes("logo_"+k+"."));return p?`<a href="${esc(p.url)}" target="_blank" rel="noopener"><img class="${big.includes(k)?"big":""}" src="${esc(p.logo)}" alt="${esc(p.name)}"></a>`:""}).join("");
   $("soc").innerHTML=SITE.social.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener" aria-label="${esc(s.name)}"><svg viewBox="0 0 24 24">${SOC[s.icon]||""}</svg></a>`).join("");
-  $("credit").innerHTML=`<a href="mailto:${esc(SITE.contact.email)}">${esc(SITE.credit)}</a>`;
-  $("yr").textContent=new Date().getFullYear();
+  $("legaltxt").innerHTML=LEGAL[L];if($("yr"))$("yr").textContent=new Date().getFullYear();
   observe();
 }
 let io;
@@ -780,37 +785,14 @@ function observe(){
   io&&io.disconnect();io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
   document.querySelectorAll(".page.on .reveal:not(.in)").forEach(e=>io.observe(e));
 }
-function slots(){
-  const S=[],add=(label,hint,get,set)=>S.push({label,hint,get});
-  const sec=t=>S.push({sec:t});
-  sec("Startseite");
-  add("Titelbild Startseite (gross)","Quer, sehr breit",()=>SITE.heroImage);
-  SITE.homeSlider.forEach((x,i)=>add(`Startseite Foto-Slider ${i+1}/${SITE.homeSlider.length}`,"Quer",()=>SITE.homeSlider[i]));
-  sec("Header-Bilder der Unterseiten");
-  [["news","News"],["about","About / Über mich"],["competition","Wettkämpfe"],["partners","Partner"]].forEach(([k,n])=>add(`Header ${n}`,"Quer, breit",()=>SITE.pageHeaders[k]));
-  add("Header Kontakt","Quer, breit",()=>SITE.contact.image);
-  sec("About");
-  add("Porträt About","Hoch",()=>SITE.about.image);
-  SITE.about.slider.forEach((x,i)=>add(`About Foto-Slider ${i+1}/${SITE.about.slider.length}`,"Quer",()=>SITE.about.slider[i]));
-  sec("Wettkämpfe");
-  SITE.competitionSlider.forEach((x,i)=>add(`Wettkampf Foto-Slider ${i+1}/${SITE.competitionSlider.length}`,"Quer",()=>SITE.competitionSlider[i]));
-  sec("News-Beiträge");
-  (SITE.news||[]).forEach((n,i)=>add(`News: ${pick(n.title)}`,"Quer",()=>n.image));
-  sec("Instagram-Raster (optional)");
-  SITE.instagram.forEach((x,i)=>add(`Instagram ${i+1}/${SITE.instagram.length}`,"Quadrat",()=>SITE.instagram[i].img||SITE.instagram[i]));
-  sec("Material (optional, Produktbilder)");
-  let n=0;
-  $("slots").innerHTML=S.map(s=>s.sec?`<div class="slot sec">${esc(s.sec)}</div>`:`<div class="slot"><span class="no">${++n}</span><img src="${esc(s.get())}" alt="" loading="lazy"><div class="lb">${esc(s.label)}<small>${esc(s.hint)}</small></div></div>`).join("");
-}
 function route(){
   const h=location.hash.slice(1);
-  const p=(PAGES.includes(h)||h==="bilder")?h:"home";
-  [...PAGES,"bilder"].forEach(x=>$("p-"+x).classList.toggle("on",x===p));
-  if(p==="bilder")slots();
+  const p=(PAGES.includes(h)||h==="legal")?h:"home";
+  [...PAGES,"bilder","legal"].forEach(x=>{const e=$("p-"+x);if(e)e.classList.toggle("on",x===p)});
   document.querySelectorAll("#nav a[data-p]").forEach(a=>a.classList.toggle("on",a.dataset.p===p));
   window.scrollTo(0,0);onScroll();observe();
 }
-function onScroll(){ $("hdr").classList.toggle("solid",window.scrollY>40||location.hash==="#bilder") }
+function onScroll(){ $("hdr").classList.toggle("solid",window.scrollY>40||location.hash==="#legal") }
 window.addEventListener("scroll",onScroll,{passive:true});
 $("cform").addEventListener("submit",e=>{
   e.preventDefault();const f=new FormData(e.target);
@@ -818,6 +800,9 @@ $("cform").addEventListener("submit",e=>{
   $("cnote").textContent=T[L].sent+SITE.contact.email;
   try{window.location.href=`mailto:${SITE.contact.email}?subject=${encodeURIComponent(f.get("subject")||"Website")}&body=${encodeURIComponent(body)}`}catch(_){}
 });
+(()=>{const c=$("card3d"),i=c&&c.querySelector(".cardin");if(!i||!matchMedia("(hover:hover)").matches)return;
+ c.addEventListener("mousemove",e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;i.style.transform=`rotateX(${(-y*16).toFixed(2)}deg) rotateY(${(x*20).toFixed(2)}deg)`});
+ c.addEventListener("mouseleave",()=>{i.style.transform=""});})();
 window.addEventListener("hashchange",route);
 render();sliders();route();
 </script>
